@@ -1,6 +1,6 @@
 # The J-Dawgs Content Clones
 
-AI clones for commercials, social posts, and business videos — built by J-Dawgs Industries in The J-Dawgs Complete Studio.
+AI clones for commercials, social posts, and business videos — built by J-Dawgs Industries LLC in The J-Dawgs Complete Studio.
 
 - Studio Short — $39
 - Studio Long — $129
@@ -16,4 +16,4 @@ Content Clones: https://jdawgsindustries.com/content-clones/
 
 No ads. We never sell your information.
 
-© J-Dawgs Industries
+© J-Dawgs Industries LLC
